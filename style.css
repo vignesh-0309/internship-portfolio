@@ -1,0 +1,592 @@
+
+/* =================================
+   VIGNESH M - PERSONAL PORTFOLIO
+   DARK BURGUNDY + PINK THEME
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg-color: #160710;
+    --second-bg: #260d1b;
+    --card-bg: #351326;
+    --main-color: #f05a9d;
+    --light-pink: #ff9bc5;
+    --text-color: #ffffff;
+    --muted-color: #d8b8c8;
+    --border-color: rgba(240, 90, 157, 0.25);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+html {
+    scroll-padding-top: 90px;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 8%;
+    background: rgba(22, 7, 16, 0.95);
+    backdrop-filter: blur(15px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--main-color);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active-link {
+    color: var(--main-color);
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HOME SECTION */
+
+.home {
+    min-height: 100vh;
+    padding: 130px 8% 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background:
+        radial-gradient(circle at 85% 50%,
+        rgba(240, 90, 157, 0.13), transparent 35%);
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.welcome,
+.section-subtitle {
+    color: var(--light-pink);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.home-content h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: var(--main-color);
+}
+
+.home-content h2 {
+    color: var(--light-pink);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: var(--muted-color);
+    line-height: 1.9;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: var(--main-color);
+    color: #210b18;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(240, 90, 157, 0.5);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--light-pink);
+    border: 2px solid var(--main-color);
+}
+
+.btn-outline:hover {
+    background: var(--main-color);
+    color: #210b18;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.social-icons a {
+    width: 43px;
+    height: 43px;
+    border: 1px solid var(--main-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--light-pink);
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: var(--main-color);
+    color: #210b18;
+    transform: translateY(-5px);
+}
+
+/* PROFILE IMAGE */
+
+.home-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-circle {
+    width: 330px;
+    height: 330px;
+    margin-top: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 7px solid var(--main-color);
+    box-shadow:
+        0 0 20px rgba(240, 90, 157, 0.5),
+        0 0 55px rgba(240, 90, 157, 0.2);
+    animation: floating 4s ease-in-out infinite;
+}
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+/* SECTION COMMON STYLE */
+
+.section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: var(--main-color);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background: var(--second-bg);
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    color: var(--muted-color);
+    line-height: 2;
+    text-align: left;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+}
+
+/* EDUCATION SECTION */
+
+.education-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    padding: 35px 25px;
+    transition: 0.4s;
+}
+
+.education-card i {
+    font-size: 42px;
+    color: var(--main-color);
+    margin-bottom: 20px;
+}
+
+.education-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.education-card h4 {
+    color: var(--light-pink);
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.education-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* SKILLS SECTION */
+
+.skills {
+    background: var(--second-bg);
+}
+
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background: var(--card-bg);
+    padding: 30px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    transition: 0.4s;
+}
+
+.skill-card i {
+    font-size: 40px;
+    color: var(--main-color);
+    margin-bottom: 18px;
+}
+
+.skill-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+/* PROJECT SECTION */
+
+.project-card {
+    background: var(--card-bg);
+    padding: 30px 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    text-align: left;
+    transition: 0.4s;
+}
+
+.project-card i {
+    font-size: 40px;
+    color: var(--main-color);
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.project-card h4 {
+    font-size: 13px;
+    color: var(--light-pink);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.project-card .project-tech {
+    color: var(--light-pink);
+    margin-top: 15px;
+}
+
+/* HOVER EFFECTS */
+
+.skill-card:hover,
+.project-card:hover,
+.education-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--main-color);
+    box-shadow: 0 10px 30px rgba(240, 90, 157, 0.15);
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    background: var(--second-bg);
+}
+
+.contact-card {
+    background: var(--card-bg);
+    padding: 30px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    transition: 0.3s;
+    overflow-wrap: anywhere;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--main-color);
+}
+
+.contact-card i {
+    color: var(--main-color);
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.contact-card h3 {
+    margin-bottom: 12px;
+}
+
+.contact-card a,
+.contact-card p {
+    color: var(--light-pink);
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px 10px;
+    text-align: center;
+    background: #10040b;
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* ANIMATIONS */
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1100px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .home {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .profile-circle {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 130px;
+    }
+
+    .home-buttons,
+    .social-icons {
+        justify-content: center;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    nav {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        padding: 17px 6%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: var(--second-bg);
+        flex-direction: column;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .home {
+        padding: 120px 6% 65px;
+    }
+
+    .home-content h1 {
+        font-size: 37px;
+    }
+
+    .home-content h2 {
+        font-size: 18px;
+    }
+
+    .profile-circle {
+        width: 230px;
+        height: 230px;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .about-content {
+        padding: 22px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .home-content h1 {
+        font-size: 31px;
+    }
+
+    .profile-circle {
+        width: 190px;
+        height: 190px;
+    }
+
+    .btn {
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+}
